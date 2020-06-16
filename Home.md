@@ -4,9 +4,13 @@ Hey folks! Here I'm gonna share the step by step on building my 1st full-stack a
 
 1. [Full-Stack React & Django - Basic REST API](https://www.youtube.com/watch?v=Uyei2iDA4Hs&t=216s) 
 * After installing Django & its requirements, inside the folder of your project, open command the line prompt and type: 
-    `pipenv shell`
-    `pipenv install django djangorestframework django-rest-knox`
-    `django-admin startproject leadmanager`
+> `pipenv shell`
+ 
+> `pipenv install django djangorestframework django-rest-knox`
+ 
+> `django-admin startproject leadmanager`
+
+* Open the files that have been created in your project using your preferenced editor framework :)
 
 
 
