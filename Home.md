@@ -1,3 +1,12 @@
 **Welcome to first full-stack application wiki!**
 
 Hey folks! Here I'm gonna share the step by step on building my 1st full-stack application deployment using React and Django with the help of [bradtraversy](https://github.com/bradtraversy) based on his youtube channel.
+
+1. [Full-Stack React & Django - Basic REST API](https://www.youtube.com/watch?v=Uyei2iDA4Hs&t=216s) 
+* After installing Django & its requirements, inside the folder of your project, open command the line prompt and type: 
+    `pipenv shell`
+    `pipenv install django djangorestframework django-rest-knox`
+    `django-admin startproject leadmanager`
+
+
+
