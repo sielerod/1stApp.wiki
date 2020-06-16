@@ -11,6 +11,8 @@ Hey folks! Here I'm gonna share the step by step on building my 1st full-stack a
 > `django-admin startproject leadmanager`
 
 * Open the files that have been created in your project using your preferenced editor framework :)
+* Generate Django App named as leads. For that... access leadmanager folder thought prompt command line and type the following to create leads folder:
+> `python manage.py startapp leads`
 
 
 
