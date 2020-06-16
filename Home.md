@@ -13,7 +13,7 @@ Hey folks! Here I'm gonna share the step by step on building my 1st full-stack a
 * Open the files that have been created in your project using your preferenced editor framework :)
 * Generate Django App named as leads. For that... access leadmanager folder thought prompt command line and type the following to create leads folder:
 > `python manage.py startapp leads`
-* Open settings.py within leadmanager folder and include in INSTALLED_APPS list your application name (in this case... leads) and rest framework reference then save it!
+* Open **settings.py** within leadmanager folder and include in INSTALLED_APPS list your application name (in this case... leads) and rest framework reference then save it!
 > INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
