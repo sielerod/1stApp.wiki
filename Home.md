@@ -27,6 +27,8 @@ Hey folks! Here I'm gonna share the step by step on building my 1st full-stack a
 
 * Let's go to leads folder and create our models in models.py (classes and its attributes)
 
-*..... 
+* Run bellow command to create those models in the database (leads\migrations\0001_initial.py) : 
 > `python manage.py makemigrations leads`
 
+> `python manage.py migrate`
+* 
