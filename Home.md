@@ -25,4 +25,12 @@ Hey folks! Here I'm gonna share the step by step on building my 1st full-stack a
     **'rest_framework'**
 ]
 
+* Let's go to leads folder and create our models in models.py
+>`class Lead(models.Model):
+    name = models.CharField(max_length=100)
+    email = models.EmailField(max_length=100,unique=True)
+    message = models.CharField(max_length=500, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)`
+*..... 
+> `python manage.py makemigrations leads`
 
