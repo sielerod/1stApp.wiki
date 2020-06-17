@@ -83,7 +83,10 @@ The get request will return just an empty array because we don't have yet any le
 
 Next, let's test the post request to create a lead using the same URL. 
 > Header:
-<print1>
+![](https://github.com/sielerod/1stFullstackApp/blob/master/print_post1.PNG)
 
-> Body:
-<print2>
+> Test post method:
+![](https://github.com/sielerod/1stFullstackApp/blob/master/print_post2.PNG)
+
+> Test delete method:
+![](https://github.com/sielerod/1stFullstackApp/blob/master/print_post3_delete.PNG)
