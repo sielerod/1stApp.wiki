@@ -66,9 +66,11 @@ Goes to urls.py, adjust import classes to also bring include from django.urls an
 
 Now we can include in the leads folder the file with URLs (urls.py)
 > `from rest_framework import routers`
+
 > `from .api import LeadViewSet`
 
 > `router = routers.DefaultRouter()`
+
 > `router.register('api/leads', LeadViewSet, 'leads')`
 
 > `urlpatterns = router.urls` 
@@ -76,4 +78,12 @@ Now we can include in the leads folder the file with URLs (urls.py)
 Save and test it by running the local server with the following command line:
 > `python manage.py runserver`
 
-You can use [postman](https://www.postman.com/downloads/) to make your request. 
+You can use [postman](https://www.postman.com/downloads/) to make your request for tests.  Open postman and run a get request to your running server URL.
+The get request will return just an empty array because we don't have yet any leads.
+
+Next, let's test the post request to create a lead using the same URL. 
+> Header:
+<print1>
+
+> Body:
+<print2>
